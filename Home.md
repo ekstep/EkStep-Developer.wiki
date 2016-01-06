@@ -222,14 +222,10 @@ Here example of Config.json file
 	   b)Displayorder
 	3. fieldName<br>
 	    a)validation<br>
-		-flag :true/false
-		 minimum : integer value
-		 maximum :integer value
+		-flag :true/false<br>
+		 minimum : integer value<br>
+		 maximum :integer value<br>
 	4. fieldHint<br>
 	5. fieldValues<br>
 	
-	6. For Single choice you can select<br>
-	      fieldType :DropDown/MultipleChoiceSingle
-	7. For Multiple choice you can select<br>
-	      fieldType: MultipleChoiceMore
 	
