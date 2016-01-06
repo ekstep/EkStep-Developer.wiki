@@ -209,3 +209,27 @@ Here example of Config.json file
   ]
 }
 ```
+<h2>Summary of Config.json</h2>
+
+  Any partner can change only following things
+    i)PartnerName
+	ii)PartnerId
+	iii)PartnerPublicKey
+	iv)Sections
+	1.SectionHeading
+	2.instructions 
+	   a)title
+	   b)Displayorder
+	3. fieldName
+	    a)validation
+		-flag :true/false
+		 minimum : integer value
+		 maximum :integer value
+	4. fieldHint
+	5. fieldValues
+	
+	6. For Single choice you can select
+	      fieldType :DropDown/MultipleChoiceSingle
+	7. For Multiple choice you can select
+	      fieldType: MultipleChoiceMore
+	
