@@ -191,14 +191,14 @@ Here example of Config.json file
 
 
       {
-        "fieldName": "Mobile Number",
+        "fieldName": "Mobile Number", //It's fieldName which will display as Label
         "fieldvalue": {
           "fieldType": "Text",
-          "fieldInputType": "phone",
+          "fieldInputType": "phone", //fieldInputType 'phone' means it will be integer like e.g. 8050691172
           "validation": {
-            "flag": true,
-            "minimum": 10,
-            "maximum": 12
+            "flag": true, //true represents validate field
+            "minimum": 10, // It represents mimimum '10' number should  be
+            "maximum": 12  // It represents maximum '12' number should  be
           }
         },
         "fieldHint": "enter mobile number",
