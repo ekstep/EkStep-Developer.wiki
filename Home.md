@@ -11,88 +11,88 @@ In Generic Partner App, there is  one configuration file(config.json) where Part
 
 <h5>The minimum and recommended hardware requirements for Android Studio are:</h5><br>
 <h6>Windows</h6><br>
-1. Microsoft Windows  10/8/7/Vista/2003 (32 or 64-bit)
-2. GB RAM minimum, 4 GB RAM recommended
-3.400 MB hard disk space + at least 1 G for Android SDK, emulator system images,    and caches
-4.1280 x 800 minimum screen resolution
+1. Microsoft Windows  10/8/7/Vista/2003 (32 or 64-bit)<br>
+2. GB RAM minimum, 4 GB RAM recommended<br>
+3.400 MB hard disk space + at least 1 G for Android SDK, emulator system images,    and caches<br>
+4.1280 x 800 minimum screen resolution<br>
 5.Java Development Kit (JDK) 7<br>
 
-Mac OS X
-Mac  OS X 10.8.5 or higher, up to 10.9 (Mavericks)
-2 GB RAM minimum, 4 GB RAM recommended
-400 MB hard disk space
-At least 1 GB for Android SDK, emulator system images, and caches
-1280 x 800 minimum screen resolution
-Java Runtime Environment (JRE) 6
-      Java Development Kit (JDK) 7
-Linux
-GNOME or KDE desktop
-GNU C Library (glibc) 2.11 or later
-2 GB RAM minimum, 4 GB RAM recommended
-400 MB hard disk space
-At least 1 GB for Android SDK, emulator system images, and caches
-1280 x 800 minimum screen resolution
-Oracle Java Development Kit (JDK) 7
+<h7>Mac OS X</h7><br>
+1. Mac  OS X 10.8.5 or higher, up to 10.9 (Mavericks)<br>
+2. 2 GB RAM minimum, 4 GB RAM recommended <br>
+3. 400 MB hard disk space<br>
+4. At least 1 GB for Android SDK, emulator system images, and caches<br>
+5. 1280 x 800 minimum screen resolution<br>
+6. Java Runtime Environment (JRE) 6<br>
+      Java Development Kit (JDK) 7<br>
+<h8>Linux</h8><br>
+1. GNOME or KDE desktop<br>
+2. GNU C Library (glibc) 2.11 or later<br>
+3. 2 GB RAM minimum, 4 GB RAM recommended<br>
+4. 400 MB hard disk space<br>
+5. At least 1 GB for Android SDK, emulator system images, and caches<br>
+6. 1280 x 800 minimum screen resolution<br>
+7. Oracle Java Development Kit (JDK) 7<br>
 
-Software required
-1.Android studio
-   http://developer.android.com/sdk/index.html
-
-
-2. JDK
-   http://www.oracle.com/technetwork/java/javase/downloads/jdk7-downloads-1880260.html
+<h9>Software required</h9><br>
+1.Android studio<br>
+   http://developer.android.com/sdk/index.html<br>
 
 
-Installation
-1.Install  JDK
-2.Set Path of JDK in Windows follow below links
-   http://www.javatpoint.com/how-to-set-path-in-java
-
-  After setting path restart system.
-3.Install Android studio
-   After successful installation open Android studio.
+2. JDK<br>
+   http://www.oracle.com/technetwork/java/javase/downloads/jdk7-downloads-1880260.html<br>
 
 
+<h10>Installation</h10><br>
+1.Install  JDK<br>
+2.Set Path of JDK in Windows follow below links<br>
+   http://www.javatpoint.com/how-to-set-path-in-java<br>
 
-Source Code
-1.create folder(Partner_Name)
-  inside folder right click and select option
-  Git Bash Here
+  After setting path restart system.<br>
+3.Install Android studio<br>
+   After successful installation open Android studio.<br>
+
+
+
+<h11>Source Code</h11><br>
+1.create folder(Partner_Name)<br>
+  inside folder right click and select option<br>
+  Git Bash Here<br>
 			  
-2. type command 
-			  a)From master -> git clone  <copy url from github master>
-                  or
-			  b)From branch -> git clone -b branchName <copy url from github branch if any>
+2. type command <br>
+	 a)From master -> git clone  <copy url from github master><br>
+                  or<br>
+	b)From branch -> git clone -b branchName <copy url from github branch if any><br>
 			 
-			 type  username & password
-After successful this, You have source-code of Generic partner app.
+	type  username & password<br>
+   After successful this, You have source-code of Generic partner app.<br>
 
 
-Import Source Code into Android Studio
-1.Open Android Studio
+<h12>Import Source Code into Android Studio</h12><br>
+1.Open Android Studio<br>
 
-2.Select File option(from Top left corner) then select Open.. Option
-Then select path of source code( e.g. C:\Partner_Name\Generic-Scripts-PUBLIC)
+2.Select File option(from Top left corner) then select Open.. Option<br>
+Then select path of source code( e.g. C:\Partner_Name\Generic-Scripts-PUBLIC)<br>
 
-3.Left SIDE-BAR there is option project click on Project
- You will see Generic-Scripts-PUBLIC(Project-name)
+3.Left SIDE-BAR there is option project click on Project<br>
+ You will see Generic-Scripts-PUBLIC(Project-name)<br>
 
-4.Click on Generic-Scripts-PUBLIC->app->src->main->assets->config.json
+4.Click on Generic-Scripts-PUBLIC->app->src->main->assets->config.json<br>
 
 
-5.Open Config.json file
-  Change in this file according to your requirements.
+5.Open Config.json file<br>
+  Change in this file according to your requirements.<br>
 
-6.Run option on Top toolbars
- Click Run->Run app
+6.Run option on Top toolbars<br>
+ Click Run->Run app<br>
 
-7.After  successful running it will build apk at following locations
+7.After  successful running it will build apk at following locations<br>
 
-C:\Partner_Name\Generic-Scripts-PUBLIC\app\build\outputs\apk
-Generic-Partner-App-1.0.local-debug.apk
+C:\Partner_Name\Generic-Scripts-PUBLIC\app\build\outputs\apk<br>
+Generic-Partner-App-1.0.local-debug.apk<br>
 
-Now you can install this apk .
-Enjoy :)
+Now you can install this apk .<br>
+Enjoy :)<br>
 
 			 
    
