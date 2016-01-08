@@ -9,13 +9,13 @@ Generic Partner App will register one time after successful registration. It cou
 In Generic Partner App, there is  one configuration file(config.json) where Partner can define their name and own set of rules like number of fields with description with their data types.
 
 
-The minimum and recommended hardware requirements for Android Studio are:
-Windows
-Microsoft Windows  10/8/7/Vista/2003 (32 or 64-bit)
-2 GB RAM minimum, 4 GB RAM recommended
-400 MB hard disk space + at least 1 G for Android SDK, emulator system images,    and caches
-1280 x 800 minimum screen resolution
-Java Development Kit (JDK) 7
+<h5>The minimum and recommended hardware requirements for Android Studio are:</h5><br>
+<h6>Windows</h6><br>
+1. Microsoft Windows  10/8/7/Vista/2003 (32 or 64-bit)
+2. GB RAM minimum, 4 GB RAM recommended
+3.400 MB hard disk space + at least 1 G for Android SDK, emulator system images,    and caches
+4.1280 x 800 minimum screen resolution
+5.Java Development Kit (JDK) 7<br>
 
 Mac OS X
 Mac  OS X 10.8.5 or higher, up to 10.9 (Mavericks)
