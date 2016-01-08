@@ -84,6 +84,12 @@ Then select path of source code( e.g. C:\Partner_Name\Generic-Scripts-PUBLIC)<br
 5.Open Config.json file<br>
   Change in this file according to your requirements.<br>
 
+<b>Note : Your IP Address should have access to 54.254.140.229<br>
+ To Know your IP Address your system visit below link<br>
+  https://www.google.co.in/webhp?sourceid=chrome-instant&ion=1&espv=2&ie=UTF-8#q=my%20ip%20address
+
+</b>
+
 6.Run option on Top toolbars<br>
  Click Run->Run app<br>
 
