@@ -89,8 +89,19 @@ Then select path of source code( e.g. C:\Partner_Name\Generic-Scripts-PUBLIC)<br
   https://www.google.co.in/webhp?sourceid=chrome-instant&ion=1&espv=2&ie=UTF-8#q=my%20ip%20address
 
 </b>
+<b>6 . To Change Logo of App</b><br>
+ a).  Go inside particular folder<br>
+      C:\Partner_Name\Generic-Scripts-PUBLIC\app\src\main\res<br>
+ b). Copy icon inside<br>
+     drawable-hdpi<br>
+     drawable-mdpi<br>
+     drawable-xhdpi<br>
+     drawable-xxhdpi<br>
+     drawable-xxhdpi<br>
 
-6.Run option on Top toolbars<br>
+   With respective dimensions name as partner_logo each image(there is already partner_logo just overwrite it)<br>
+
+7.Run option on Top toolbars<br>
  Click Run->Run app<br>
 
 7.After  successful running it will build apk at following locations<br>
