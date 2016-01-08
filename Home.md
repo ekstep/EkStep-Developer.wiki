@@ -180,8 +180,8 @@ Here example of Config.json file
           "fieldInputType": "number", //where user can enter age as integer like 12,24,35,36 etc
           "validation": {
             "flag": true, //true represents  validate field
-            "minimum": 3, // It represents mimimum '3' years should be
-            "maximum": 10 // It represents maximum '10' years should be
+            "minimum": 3, // It represents mimimum value should be 3
+            "maximum": 10 // It represents maximum value should be 10
           }
         },
         "fieldHint": "enter age in years only",
