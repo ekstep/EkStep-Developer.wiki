@@ -25,7 +25,8 @@ In Generic Partner App, there is  one configuration file(config.json) where Part
 5. 1280 x 800 minimum screen resolution<br>
 6. Java Runtime Environment (JRE) 6<br>
       Java Development Kit (JDK) 7<br>
-<h8>Linux</h8><br>
+
+<b>Linux</b><br>
 1. GNOME or KDE desktop<br>
 2. GNU C Library (glibc) 2.11 or later<br>
 3. 2 GB RAM minimum, 4 GB RAM recommended<br>
@@ -34,7 +35,7 @@ In Generic Partner App, there is  one configuration file(config.json) where Part
 6. 1280 x 800 minimum screen resolution<br>
 7. Oracle Java Development Kit (JDK) 7<br>
 
-<h9>Software required</h9><br>
+<b>Software required</b><br>
 1.Android studio<br>
    http://developer.android.com/sdk/index.html<br>
 
@@ -43,7 +44,7 @@ In Generic Partner App, there is  one configuration file(config.json) where Part
    http://www.oracle.com/technetwork/java/javase/downloads/jdk7-downloads-1880260.html<br>
 
 
-<h10>Installation</h10><br>
+<b>Installation</b><br>
 1.Install  JDK<br>
 2.Set Path of JDK in Windows follow below links<br>
    http://www.javatpoint.com/how-to-set-path-in-java<br>
@@ -54,7 +55,7 @@ In Generic Partner App, there is  one configuration file(config.json) where Part
 
 
 
-<h11>Source Code</h11><br>
+<b>Source Code</b><br>
 1.create folder(Partner_Name)<br>
   inside folder right click and select option<br>
   Git Bash Here<br>
@@ -68,7 +69,7 @@ In Generic Partner App, there is  one configuration file(config.json) where Part
    After successful this, You have source-code of Generic partner app.<br>
 
 
-<h12>Import Source Code into Android Studio</h12><br>
+<b>Import Source Code into Android Studio</b><br>
 1.Open Android Studio<br>
 
 2.Select File option(from Top left corner) then select Open.. Option<br>
@@ -97,7 +98,7 @@ Enjoy :)<br>
 			 
    
 
-Here example of Config.json file
+<b>Here example of Config.json file</b>
 
 ```javascript
 {
@@ -152,7 +153,7 @@ Here example of Config.json file
           "validation": {
             "flag": true,  //true represents  validate field
             "minimum": 1,  // It represents mimimum '1' field has to select
-            "maximum": 0   // It represents maximum  '0'  means has no limitations
+            "maximum": 2   // It represents maximum  '2' field has to select
           }
         },
         "fieldHint": "You can select one or more options",
@@ -292,6 +293,21 @@ Here example of Config.json file
         },
         "fieldHint": "enter mobile number",
         "displayOrder": 2,
+        "fieldValues": []
+      },
+      {
+        "fieldName": "Price",
+        "fieldvalue": {
+          "fieldType": "Text",
+          "fieldInputType": "numberDecimal", //where user can enter decimal values e.g. 50.65,75,85.82,
+          "validation": {
+            "flag": true,
+            "minimum": 50,
+            "maximum": 124
+          }
+        },
+        "fieldHint": "enter Price ",
+        "displayOrder": 10,
         "fieldValues": []
       }
     ]
