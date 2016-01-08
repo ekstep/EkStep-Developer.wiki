@@ -8,6 +8,95 @@ Generic Partner App will register one time after successful registration. It cou
 
 In Generic Partner App, there is  one configuration file(config.json) where Partner can define their name and own set of rules like number of fields with description with their data types.
 
+
+The minimum and recommended hardware requirements for Android Studio are:
+Windows
+Microsoft Windows  10/8/7/Vista/2003 (32 or 64-bit)
+2 GB RAM minimum, 4 GB RAM recommended
+400 MB hard disk space + at least 1 G for Android SDK, emulator system images,    and caches
+1280 x 800 minimum screen resolution
+Java Development Kit (JDK) 7
+
+Mac OS X
+Mac  OS X 10.8.5 or higher, up to 10.9 (Mavericks)
+2 GB RAM minimum, 4 GB RAM recommended
+400 MB hard disk space
+At least 1 GB for Android SDK, emulator system images, and caches
+1280 x 800 minimum screen resolution
+Java Runtime Environment (JRE) 6
+      Java Development Kit (JDK) 7
+Linux
+GNOME or KDE desktop
+GNU C Library (glibc) 2.11 or later
+2 GB RAM minimum, 4 GB RAM recommended
+400 MB hard disk space
+At least 1 GB for Android SDK, emulator system images, and caches
+1280 x 800 minimum screen resolution
+Oracle Java Development Kit (JDK) 7
+
+Software required
+1.Android studio
+   http://developer.android.com/sdk/index.html
+
+
+2. JDK
+   http://www.oracle.com/technetwork/java/javase/downloads/jdk7-downloads-1880260.html
+
+
+Installation
+1.Install  JDK
+2.Set Path of JDK in Windows follow below links
+   http://www.javatpoint.com/how-to-set-path-in-java
+
+  After setting path restart system.
+3.Install Android studio
+   After successful installation open Android studio.
+
+
+
+Source Code
+1.create folder(Partner_Name)
+  inside folder right click and select option
+  Git Bash Here
+			  
+2. type command 
+			  a)From master -> git clone  <copy url from github master>
+                  or
+			  b)From branch -> git clone -b branchName <copy url from github branch if any>
+			 
+			 type  username & password
+After successful this, You have source-code of Generic partner app.
+
+
+Import Source Code into Android Studio
+1.Open Android Studio
+
+2.Select File option(from Top left corner) then select Open.. Option
+Then select path of source code( e.g. C:\Partner_Name\Generic-Scripts-PUBLIC)
+
+3.Left SIDE-BAR there is option project click on Project
+ You will see Generic-Scripts-PUBLIC(Project-name)
+
+4.Click on Generic-Scripts-PUBLIC->app->src->main->assets->config.json
+
+
+5.Open Config.json file
+  Change in this file according to your requirements.
+
+6.Run option on Top toolbars
+ Click Run->Run app
+
+7.After  successful running it will build apk at following locations
+
+C:\Partner_Name\Generic-Scripts-PUBLIC\app\build\outputs\apk
+Generic-Partner-App-1.0.local-debug.apk
+
+Now you can install this apk .
+Enjoy :)
+
+			 
+   
+
 Here example of Config.json file
 
 ```javascript
