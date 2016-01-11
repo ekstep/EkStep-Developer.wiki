@@ -84,9 +84,11 @@ Then select path of source code( e.g. C:\Partner_Name\Generic-Scripts-PUBLIC)<br
 5.Open Config.json file<br>
   Change in this file according to your requirements.<br>
 
-<b>Note : Your IP Address should have access to 54.254.140.229<br>
- To Know your IP Address your system visit below link<br>
-  https://www.google.co.in/webhp?sourceid=chrome-instant&ion=1&espv=2&ie=UTF-8#q=my%20ip%20address
+<b>Note :Your IP Address should have access to 54.254.140.229<br>
+         To get updated <b>GenieServices</b><br>
+         It's required while building(running) app .
+         To Know your IP Address your system visit below link<br>
+         https://www.google.co.in/webhp?sourceid=chrome-instant&ion=1&espv=2&ie=UTF-8#q=my%20ip%20address
 
 </b>
 <b>6 . To Change Logo of App</b><br>
