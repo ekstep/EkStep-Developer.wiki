@@ -12,28 +12,16 @@ In Generic Partner App, there is  one configuration file(config.json) where Part
 <h5>The minimum and recommended hardware requirements for Android Studio are:</h5>
 <b>Windows</b><br>
 1. Microsoft Windows  10/8/7/Vista/2003 (32 or 64-bit)<br>
-2. GB RAM minimum, 4 GB RAM recommended<br>
-3.400 MB hard disk space + at least 1 G for Android SDK, emulator system images,    and caches<br>
-4.1280 x 800 minimum screen resolution<br>
-5.Java Development Kit (JDK) 7<br>
+2.Java Development Kit (JDK) 7<br>
 
 <b>Mac OS X</b><br>
 1. Mac  OS X 10.8.5 or higher, up to 10.9 (Mavericks)<br>
-2. 2 GB RAM minimum, 4 GB RAM recommended <br>
-3. 400 MB hard disk space<br>
-4. At least 1 GB for Android SDK, emulator system images, and caches<br>
-5. 1280 x 800 minimum screen resolution<br>
-6. Java Runtime Environment (JRE) 6<br>
+2. Java Runtime Environment (JRE) 6<br>
       Java Development Kit (JDK) 7<br>
 
 <b>Linux</b><br>
 1. GNOME or KDE desktop<br>
-2. GNU C Library (glibc) 2.11 or later<br>
-3. 2 GB RAM minimum, 4 GB RAM recommended<br>
-4. 400 MB hard disk space<br>
-5. At least 1 GB for Android SDK, emulator system images, and caches<br>
-6. 1280 x 800 minimum screen resolution<br>
-7. Oracle Java Development Kit (JDK) 7<br>
+2. Oracle Java Development Kit (JDK) 7<br>
 
 <b>Software required</b><br>
 1.Android studio<br>
@@ -352,4 +340,34 @@ Enjoy :)<br>
 	4. fieldHint<br>
 	5. fieldValues<br>
 	
+
+<b>Generic Partner App functionaliy( for partner developer)</b><br>
+ 1. Register the partner(partner.register(String partnerID, String publicKey, IResponseHandler responseHandler))<br>
+ 2. Read the configuration file(readConfigFile())<br>
+ 3. Store the configuration file( storeConfigModel())<br>
+ 4. To start OE_EVENT (generateOEStartEvent() )<br>
+ 5. To display form (displayForm()) based on configuration file.<br>
+ 6. To validate form data( isValidateData())<br>
+ 7. Send data to Genie services( sendDataToGenieServices())<br>
+    i.  End the partner session<br>
+        partner.terminatePartnerSession(Util.partnerId, endSessionResponseHandler)<br>
+	ii. Create Profile<br>
+        userProfile.createUserProfile(profile, userProfileResponseHandler)<br>
+        where you will get UID on succuess<br>
+
+    iv. Set current User<br>
+        userProfile.setCurrentUser(UID, currentuserSetResponseHandler)<br>
+
+    v. Get current User<br>
+       userProfile.getCurrentUser(currentGetuserResponseHandler);<br>
+
+    vi. Start session<br>
+        partner.startPartnerSession(Util.partnerId,startSessionResponseHandler);<br>
+
+    vii. Send partner data to Genie services<br>
+         partner.sendData(UID,partnerData,partnerDataResponseHandler);<br>
+	viii. To end OE_EVENT (generateOEEndEvent() )<br>
+	
+ 8. To exit the app(exitApp())<br>
+
 	
