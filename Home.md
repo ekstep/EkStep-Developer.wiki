@@ -9,7 +9,7 @@ Generic Partner App will register one time after successful registration. It cou
 In Generic Partner App, there is  one configuration file(config.json) where Partner can define their name and own set of rules like number of fields with description with their data types.
 
 
-<h5>The minimum and recommended hardware requirements for Android Studio are:</h5>
+<h5>The minimum requirements for Android Studio are:</h5>
 <b>Windows</b><br>
 1. Microsoft Windows  10/8/7/Vista/2003 (32 or 64-bit)<br>
 2.Java Development Kit (JDK) 7<br>
