@@ -44,7 +44,7 @@ In Generic Partner App, there is  one configuration file(config.json) where Part
 
 
 <b>Source Code</b><br>
-1.create folder(Partner_Name)<br>
+1.create new folder(Partner_Name)<br>
   inside folder right click and select option<br>
   Git Bash Here<br>
 			  
