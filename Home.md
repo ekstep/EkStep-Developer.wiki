@@ -44,16 +44,11 @@ In Generic Partner App, there is  one configuration file(config.json) where Part
 
 
 <b>Source Code</b><br>
-1.create new folder(Partner_Name)<br>
-  inside folder right click and select option<br>
-  Git Bash Here<br>
+1.Download the source code<br>
+  https://github.com/ekstep/Generic-Scripts-PUBLIC<br>
 			  
-2. type command <br>
-	 a)From master -> git clone  <copy url from github master><br>
-                  or<br>
-	b)From branch -> git clone -b branchName <copy url from github branch if any><br>
-			 
-	type  username & password<br>
+2. Unzip(extract) it<br>
+	
    After successful this, You have source-code of Generic partner app.<br>
 
 
@@ -61,12 +56,12 @@ In Generic Partner App, there is  one configuration file(config.json) where Part
 1.Open Android Studio<br>
 
 2.Select File option(from Top left corner) then select Open.. Option<br>
-Then select path of source code( e.g. C:\Partner_Name\Generic-Scripts-PUBLIC)<br>
+Then select path of source code( e.g. C:\Generic-Scripts-PUBLIC-master)<br>
 
 3.Left SIDE-BAR there is option project click on Project<br>
- You will see Generic-Scripts-PUBLIC(Project-name)<br>
+ You will see Generic-Scripts-PUBLIC-master(Project-name)<br>
 
-4.Click on Generic-Scripts-PUBLIC->app->src->main->assets->config.json<br>
+4.Click on Generic-Scripts-PUBLIC-master ->app->src->main->assets->config.json<br>
 
 
 5.Open Config.json file<br>
@@ -76,7 +71,7 @@ Then select path of source code( e.g. C:\Partner_Name\Generic-Scripts-PUBLIC)<br
 </b>
 <b>6 . To Change Logo of App</b><br>
  a).  Go inside particular folder<br>
-      C:\Partner_Name\Generic-Scripts-PUBLIC\app\src\main\res<br>
+      C:\Generic-Scripts-PUBLIC-master\app\src\main\res<br>
  b). Copy icon inside<br>
      drawable-hdpi<br>
      drawable-mdpi<br>
@@ -91,7 +86,7 @@ Then select path of source code( e.g. C:\Partner_Name\Generic-Scripts-PUBLIC)<br
 
 7.After  successful running it will build apk at following locations<br>
 
-C:\Partner_Name\Generic-Scripts-PUBLIC\app\build\outputs\apk<br>
+C:\Generic-Scripts-PUBLIC-master\app\build\outputs\apk<br>
 Generic-Partner-App-1.0.local-debug.apk<br>
 
 Now you can install this apk .<br>
